@@ -142,6 +142,8 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(0,0,0,
 /* Guide pages: the guide markup carries its own scoped styles */
 .guide-wrap{padding:28px 0 56px}
 .guide-wrap .back{display:inline-block;margin:0 0 18px;font-weight:600;font-size:15px;text-decoration:none}
+.guide-wrap .byline{margin:-8px 0 18px;font-size:14.5px;color:var(--muted)}
+.guide-wrap .byline a{color:var(--soft)}
 
 /* Footer */
 footer{border-top:1px solid var(--line);padding:36px 0 44px;font-size:14.5px;color:var(--muted)}
