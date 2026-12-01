@@ -1,0 +1,24 @@
+# Veterans in Brazil — https://www.veteransinbrazil.com
+# Everyone is welcome to read and index this site, including search engines
+# and AI assistants. We want veterans to find this information wherever they look.
+
+User-agent: *
+Allow: /
+
+# AI search and assistant crawlers, named so it's clear they're welcome
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+Allow: /
+
+Sitemap: https://www.veteransinbrazil.com/sitemap.xml
