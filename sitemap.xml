@@ -12,12 +12,12 @@
   </url>
   <url>
     <loc>https://www.veteransinbrazil.com/resources</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.veteransinbrazil.com/community-hub</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -53,6 +53,11 @@
   <url>
     <loc>https://www.veteransinbrazil.com/cost-of-living-in-brazil</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.veteransinbrazil.com/faq</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
